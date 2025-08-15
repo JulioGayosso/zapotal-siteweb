@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zapotal Refacciones</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-pIV1XqOdfK9W3r2GmJb6WcGz0vwlxM7+9T5up8y6+VQk8jP+K6+E9Z1rjR4YjZ5eZ0VqC4d+9nAqN0g5u/sZ1g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="img/logo-zapotal.png" alt="Zapotal Refacciones">
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#pieza">Encuentra tu pieza</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero / Slider -->
+    <section id="inicio" class="slider">
+        <div class="slides">
+            <div class="slide active">
+                <img src="img/portada-zapotal.jpg" alt="Refacción 1">
+                <div class="slide-content">
+                    <h2>Refacciones confiables</h2>
+                    <p>Encuentra lo que necesitas rápidamente</p>
+                    <a href="#pieza" class="btn">Encuentra tu pieza</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="img/slide2.jpg" alt="Refacción 2">
+                <div class="slide-content">
+                    <h2>Entrega rápida</h2>
+                    <p>Enviamos a todo Villahermosa</p>
+                    <a href="#pieza" class="btn">Encuentra tu pieza</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="img/slide3.jpg" alt="Refacción 3">
+                <div class="slide-content">
+                    <h2>Asesoría personalizada</h2>
+                    <p>Te ayudamos a elegir la pieza correcta</p>
+                    <a href="#pieza" class="btn">Encuentra tu pieza</a>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <span class="prev">&#10094;</span>
+            <span class="next">&#10095;</span>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <h2>Nuestros Servicios</h2>
+            <div class="cards">
+                <div class="card">
+                    <i class="fas fa-tools fa-2x"></i>
+                    <h3>Asesoría Personalizada</h3>
+                    <p>Te ayudamos a encontrar exactamente lo que necesitas.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-cogs fa-2x"></i>
+                    <h3>Refacciones de Todas las Marcas</h3>
+                    <p>Piezas originales y de calidad garantizada.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-truck fa-2x"></i>
+                    <h3>Entrega a Domicilio</h3>
+                    <p>Enviamos a cualquier parte de Villahermosa.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-clock fa-2x"></i>
+                    <h3>Piezas en 1-3 Días</h3>
+                    <p>Si no están en stock, las conseguimos rápido.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    
+    <!-- Mapa y dirección -->
+   <section id="mapa" class="map-section">
+    <div class="container">
+        <h2>📍 Cómo llegar</h2>
+        <p>Av Francisco Trujillo Gurría 1124, Col. José María Pino Suárez, Villahermosa, Tabasco</p>
+        <div class="map-wrapper">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.850845918241!2d-92.94367528470034!3d17.98787568804007!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85f5e56e21aef5d3%3A0x4d4b45163b6d0b55!2sAv%20Francisco%20Trujillo%20Gurr%C3%ADa%201124%2C%20Villahermosa%2C%20Tabasco!5e0!3m2!1ses!2smx!4v1692112345678!5m2!1ses!2smx" 
+                width="600" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+</section>
+
+    <!-- Encuentra tu pieza -->
+    <section id="pieza" class="form-section">
+        <div class="container form-container">
+            <h2>Encuentra tu pieza</h2>
+            <form id="piezaForm">
+                <input type="text" id="nombre" placeholder="Nombre completo" required>
+                <input type="email" id="correo" placeholder="Correo electrónico" required>
+                <input type="text" id="telefono" placeholder="Teléfono (opcional)">
+                <input type="text" id="marca" placeholder="Marca del vehículo/equipo">
+                <input type="text" id="modelo" placeholder="Modelo / Año">
+                <input type="text" id="piezaBuscada" placeholder="Pieza que buscas" required>
+                <textarea id="comentarios" placeholder="Comentarios adicionales"></textarea>
+                <button type="submit" class="btn">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="form-section">
+        <div class="container form-container">
+            <h2>Contáctanos</h2>
+            <form id="contactoForm">
+                <input type="text" id="contactoNombre" placeholder="Nombre completo" required>
+                <input type="email" id="contactoCorreo" placeholder="Correo electrónico" required>
+                <input type="text" id="contactoTelefono" placeholder="Teléfono">
+                <textarea id="contactoMensaje" placeholder="Mensaje"></textarea>
+                <button type="submit" class="btn">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Zapotal Refacciones</h3>
+                <p>Dirección: Av Francisco Trujillo Gurría 1124, Col. Jose Maria Pino Suarez, Villahermosa</p>
+                <p>WhatsApp: 9931387917</p>
+            </div>
+            <div class="footer-col">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#pieza">Encuentra tu pieza</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+           <div class="footer-col">
+    <h3>Síguenos</h3>
+    <a href="https://www.facebook.com/profile.php?id=61573183873927" target="_blank" class="social-icon">
+        <!-- SVG oficial de Facebook -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" width="24" height="24">
+            <path d="M22.675 0h-21.35C.598 0 0 .6 0 1.333v21.334C0 23.4.598 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.464.098 2.795.142v3.24l-1.918.001c-1.504 0-1.796.715-1.796 1.763v2.31h3.59l-.467 3.622h-3.123V24h6.116C23.403 24 24 23.4 24 22.667V1.333C24 .6 23.403 0 22.675 0z"/>
+        </svg>
+    </a>
+</div>
+
+
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Zapotal Refacciones. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp flotante -->
+    <a href="https://wa.me/9931387917" target="_blank" class="whatsapp-float">
+        <img src="img/logo-zapotal.png" alt="WhatsApp">
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
